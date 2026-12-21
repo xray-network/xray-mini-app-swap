@@ -10,11 +10,11 @@
   },
   "routes": [
     {
-      "pattern": "wiki.xraynetwork.io/mini-apps/swap",
+      "pattern": "wiki.xraynetwork.io/mini-apps/xray-swap",
       "zone_name": "xraynetwork.io"
     },
     {
-      "pattern": "wiki.xraynetwork.io/mini-apps/swap/*",
+      "pattern": "wiki.xraynetwork.io/mini-apps/xray-swap/*",
       "zone_name": "xraynetwork.io"
     }
   ]
